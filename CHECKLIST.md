@@ -48,20 +48,20 @@ Referencia: `indicaciones.txt` (enunciado del desafío de Alura). Stack: OpenAI 
 - [x] Probada la app Streamlit real en el navegador (chat multi-turno, cita fuentes correctas)
 
 ## 8. GitHub
-- [ ] Crear repo público
-- [ ] Push del proyecto (sin secretos)
+- [ ] Crear repo público — **lo hace el usuario**
+- [ ] Push del proyecto (sin secretos) — **lo hace el usuario**
 
 ## 9. Deploy en Streamlit Community Cloud
-- [ ] Conectar repo, configurar secrets
+- [ ] Conectar repo, configurar secrets (pendiente de que el repo exista en GitHub)
 - [ ] Deploy exitoso
 - [ ] Captura de pantalla o video del agente corriendo en la nube
 
 ## 10. README.md
-- [ ] Descripción general
-- [ ] Arquitectura de la solución
-- [ ] Tecnologías y herramientas utilizadas
-- [ ] Nota sobre desviación del requisito OCI
-- [ ] Instrucciones para ejecutar el proyecto
-- [ ] Ejemplos de preguntas
-- [ ] Ejemplos de respuestas
-- [ ] Imagen/video del deploy
+- [x] Descripción general
+- [x] Arquitectura de la solución (diagrama mermaid)
+- [x] Tecnologías y herramientas utilizadas
+- [x] Nota sobre desviación del requisito OCI
+- [x] Instrucciones para ejecutar el proyecto
+- [x] Ejemplos de preguntas
+- [x] Ejemplos de respuestas (reales, capturados en las pruebas)
+- [ ] Imagen/video del deploy (pendiente hasta tener la app publicada en Streamlit Cloud)
