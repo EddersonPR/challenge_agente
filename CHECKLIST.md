@@ -23,10 +23,10 @@ Referencia: `indicaciones.txt` (enunciado del desafío de Alura). Stack: OpenAI 
 - [x] Comunicación Interna (HTML, MD)
 
 ## 3. Supabase (vector store)
-- [ ] Crear proyecto Supabase (free tier) — **en progreso, lo crea el usuario**
+- [x] Crear proyecto Supabase (free tier) — proyecto `agentes_ia`, región Ohio (us-east-2)
 - [x] Script `sql/supabase_setup.sql` listo (extensión `vector`, tabla `documents`, función `match_documents`)
-- [ ] Ejecutar el SQL en el proyecto real
-- [ ] Guardar credenciales en `.env` local
+- [x] Ejecutar el SQL en el proyecto real (con RLS habilitado; acceso solo vía `service_role key`)
+- [x] Guardar credenciales en `.env` local
 
 ## 4. Pipeline de ingesta
 - [x] `src/ingestion/loaders.py` (dispatcher por extensión)
@@ -42,9 +42,10 @@ Referencia: `indicaciones.txt` (enunciado del desafío de Alura). Stack: OpenAI 
 - [x] `src/app/streamlit_app.py` (chat)
 
 ## 7. Pruebas locales
-- [ ] `ingest.py` corre sin errores y puebla Supabase
-- [ ] Chat local responde correctamente sobre 3+ categorías distintas
-- [ ] Recolectar ejemplos reales de preguntas/respuestas para el README
+- [x] `ingest.py` corre sin errores y puebla Supabase (43 chunks indexados)
+- [x] Chat local responde correctamente sobre 4 categorías distintas (RH, Finanzas, Legal, Operaciones) citando fuentes
+- [x] Recolectar ejemplos reales de preguntas/respuestas para el README (`scripts/test_agent.py`)
+- [x] Probada la app Streamlit real en el navegador (chat multi-turno, cita fuentes correctas)
 
 ## 8. GitHub
 - [ ] Crear repo público
