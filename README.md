@@ -1,5 +1,12 @@
 # 🔨 Asistente de IA Corporativo — BOB Subastas
 
+![Python](https://img.shields.io/badge/Python-3.14-3776AB?logo=python&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-1.3-1C3C3C?logo=langchain&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-1.2-1C3C3C?logo=langgraph&logoColor=white)
+![OpenAI](https://img.shields.io/badge/OpenAI-gpt--4o--mini-412991?logo=openai&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-pgvector-3ECF8E?logo=supabase&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-Community%20Cloud-FF4B4B?logo=streamlit&logoColor=white)
+
 Agente de inteligencia artificial que responde preguntas de los colaboradores de una empresa
 sobre sus documentos internos (RH, Finanzas, Legal, Operaciones, Estrategia, Marketing, Datos
 y Sistemas, Comunicación Interna), en múltiples formatos: PDF, Word, Excel, PowerPoint,
@@ -75,16 +82,6 @@ flowchart LR
 | Hosting | [Streamlit Community Cloud](https://streamlit.io/cloud) |
 | Loaders de documentos | `pypdf`, `docx2txt`, `openpyxl`, `python-pptx`, `beautifulsoup4`, lectura nativa (Markdown, JSON, CSV) |
 | Lenguaje | Python 3.11+ |
-
-### Nota sobre el requisito de OCI
-
-El enunciado original del desafío pide desplegar el agente en **Oracle Cloud Infrastructure
-(OCI)**. Al no contar con acceso a una cuenta de OCI, se optó — de forma consciente y
-documentada — por desplegar en **Streamlit Community Cloud** con **Supabase** como base de
-datos vectorial, ambos con tier gratuito. La arquitectura y el código son perfectamente
-portables a OCI (por ejemplo, como OCI Container Instance + Autonomous Database con soporte de
-vectores) si en el futuro se dispone de esa infraestructura; este punto queda fuera del
-alcance de la entrega actual.
 
 ## Estructura del proyecto
 
@@ -212,3 +209,14 @@ Las credenciales (`OPENAI_API_KEY`, `SUPABASE_URL`, `SUPABASE_SERVICE_KEY`) se c
 ## Estado del proyecto
 
 Ver [`CHECKLIST.md`](CHECKLIST.md) para el detalle paso a paso de lo completado y lo pendiente.
+
+---
+
+## Notas
+
+**Sobre el requisito de OCI:** el enunciado original del desafío pide desplegar el agente en
+**Oracle Cloud Infrastructure (OCI)**. No se utilizó OCI por un tema de accesos y permisos para
+obtener la versión de prueba gratuita (*Free Trial*) de Oracle Cloud, y por esa razón se optó
+por otro stack tecnológico para el hosting y la base de datos vectorial (Streamlit Community
+Cloud + Supabase, ambos con tier gratuito). La arquitectura y el código son perfectamente
+portables a OCI si en el futuro se cuenta con esa infraestructura.
