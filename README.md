@@ -48,12 +48,18 @@ flowchart LR
 - **Ingesta** (`src/ingestion/`): recorre `data/sample_docs/`, carga cada archivo con el loader
   adecuado según su extensión, lo trocea, genera embeddings y lo sube a Supabase junto con
   metadata (`categoria`, `archivo`).
-- **Agente** (`src/rag/`): un agente ReAct construido con LangGraph que tiene una única tool,
-  `buscar_documentos`, para hacer *similarity search* sobre pgvector (opcionalmente filtrando
-  por categoría). El modelo decide cuándo invocarla y redacta la respuesta final citando la
-  fuente.
+- **Agente** (`src/rag/`): un agente ReAct construido con LangGraph (`create_react_agent` de
+  `langgraph.prebuilt`) que tiene una única tool, `buscar_documentos` (definida con `@tool`),
+  para hacer *similarity search* sobre pgvector (opcionalmente filtrando por categoría). El
+  modelo decide cuándo invocarla y redacta la respuesta final citando la fuente.
+- **Config centralizada** (`src/config.py`): carga de API keys y nombres de modelo en un único
+  módulo, en vez de repetir `os.getenv(...)` por archivo.
 - **UI** (`src/app/streamlit_app.py`): chat en Streamlit que mantiene el historial de la
   conversación en sesión y llama al agente en cada turno.
+
+> El agente sigue el mismo patrón enseñado en el curso de LangGraph de Alura
+> (`create_react_agent(model=llm, tools=tools, prompt=...)`), y las versiones de
+> `langchain`/`langgraph`/`langchain-openai` usadas aquí coinciden con las de ese curso.
 
 ## Tecnologías y herramientas utilizadas
 
@@ -85,6 +91,7 @@ challenge_agente/
 ├── data/sample_docs/       # documentos ficticios de ejemplo, por categoría
 ├── sql/supabase_setup.sql  # extensión pgvector, tabla documents, función match_documents
 ├── src/
+│   ├── config.py             # API keys y nombres de modelo, centralizados
 │   ├── ingestion/           # loaders.py, ingest.py
 │   ├── rag/                 # vectorstore.py, tools.py, graph.py, prompts.py
 │   └── app/                 # streamlit_app.py

@@ -4,13 +4,10 @@ Uso: python -m src.ingestion.ingest
 """
 from pathlib import Path
 
-from dotenv import load_dotenv
 from langchain_text_splitters import RecursiveCharacterTextSplitter
 
 from src.ingestion.loaders import load_file
 from src.rag.vectorstore import get_vectorstore
-
-load_dotenv()
 
 ROOT = Path(__file__).resolve().parent.parent.parent
 SAMPLE_DOCS = ROOT / "data" / "sample_docs"
