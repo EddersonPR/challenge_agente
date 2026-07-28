@@ -10,17 +10,17 @@ Referencia: `indicaciones.txt` (enunciado del desafío de Alura). Stack: OpenAI 
 - [x] `requirements.txt`
 - [x] `.env.example`
 - [x] `git init`
-- [ ] Primer commit
+- [x] Primer commit
 
-## 2. Documentos de ejemplo (multi-formato / multi-categoría)
-- [ ] RH (PDF, DOCX)
-- [ ] Finanzas (XLSX, PDF)
-- [ ] Legal (DOCX, PDF)
-- [ ] Operaciones (MD, PDF)
-- [ ] Estrategia (PPTX)
-- [ ] Marketing (PPTX, XLSX)
-- [ ] Datos y Sistemas (JSON, CSV)
-- [ ] Comunicación Interna (HTML, MD)
+## 2. Documentos de ejemplo (multi-formato / multi-categoría) — empresa: BOB Subastas
+- [x] RH (PDF, DOCX)
+- [x] Finanzas (XLSX, PDF)
+- [x] Legal (DOCX, PDF)
+- [x] Operaciones (MD, PDF)
+- [x] Estrategia (PPTX)
+- [x] Marketing (PPTX, XLSX)
+- [x] Datos y Sistemas (JSON, CSV)
+- [x] Comunicación Interna (HTML, MD)
 
 ## 3. Supabase (vector store)
 - [ ] Crear proyecto Supabase (free tier)
@@ -29,17 +29,17 @@ Referencia: `indicaciones.txt` (enunciado del desafío de Alura). Stack: OpenAI 
 - [ ] Guardar credenciales en `.env` local
 
 ## 4. Pipeline de ingesta
-- [ ] `src/ingestion/loaders.py` (dispatcher por extensión)
-- [ ] `src/ingestion/ingest.py` (chunking + embeddings + upsert a Supabase)
+- [x] `src/ingestion/loaders.py` (dispatcher por extensión)
+- [x] `src/ingestion/ingest.py` (chunking + embeddings + upsert a Supabase)
 
 ## 5. Agente RAG (LangChain + LangGraph)
-- [ ] `src/rag/vectorstore.py`
-- [ ] `src/rag/tools.py` (retriever tool)
-- [ ] `src/rag/graph.py` (agente ReAct)
-- [ ] `src/rag/prompts.py`
+- [x] `src/rag/vectorstore.py`
+- [x] `src/rag/tools.py` (retriever tool)
+- [x] `src/rag/graph.py` (agente ReAct)
+- [x] `src/rag/prompts.py`
 
 ## 6. UI Streamlit
-- [ ] `src/app/streamlit_app.py` (chat)
+- [x] `src/app/streamlit_app.py` (chat)
 
 ## 7. Pruebas locales
 - [ ] `ingest.py` corre sin errores y puebla Supabase

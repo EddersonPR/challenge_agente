@@ -1,0 +1,59 @@
+{
+  "servicio": "BOB Marketplace API",
+  "version": "2.4.0",
+  "descripcion": "Catalogo de APIs internas que dan soporte al marketplace de subastas de BOB.",
+  "endpoints": [
+    {
+      "nombre": "Lotes",
+      "base_path": "/api/v2/lotes",
+      "metodos": [
+        "GET",
+        "POST",
+        "PATCH"
+      ],
+      "descripcion": "CRUD de lotes (vehiculos, maquinaria, equipos) publicados en el marketplace."
+    },
+    {
+      "nombre": "Subastas",
+      "base_path": "/api/v2/subastas",
+      "metodos": [
+        "GET",
+        "POST"
+      ],
+      "descripcion": "Gestion de ventanas de subasta en vivo asociadas a un lote."
+    },
+    {
+      "nombre": "Pujas",
+      "base_path": "/api/v2/pujas",
+      "metodos": [
+        "GET",
+        "POST"
+      ],
+      "descripcion": "Registro de ofertas/pujas de compradores sobre un lote en subasta."
+    },
+    {
+      "nombre": "Aliados",
+      "base_path": "/api/v2/aliados",
+      "metodos": [
+        "GET",
+        "POST",
+        "PATCH"
+      ],
+      "descripcion": "Empresas consignantes (aliados) y sus lotes asociados."
+    },
+    {
+      "nombre": "Liquidaciones",
+      "base_path": "/api/v2/liquidaciones",
+      "metodos": [
+        "GET",
+        "POST"
+      ],
+      "descripcion": "Calculo y registro de liquidaciones a aliados tras el cierre de un lote."
+    }
+  ],
+  "autenticacion": "OAuth2 client-credentials, tokens de corta duracion (15 min)",
+  "entorno": {
+    "produccion": "https://api.somosbob.com",
+    "staging": "https://api-staging.somosbob.com"
+  }
+}

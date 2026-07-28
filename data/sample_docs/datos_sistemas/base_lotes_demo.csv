@@ -1,0 +1,9 @@
+codigo_lote,categoria,marca,anio,ubicacion,estado,precio_usd,modalidad
+L01874_SL01_V03,Vehiculos livianos,Peugeot,2021,"Miraflores, Lima",operativo,8000,venta_directa
+L01859_SL02_V01,Maquinaria pesada,Caterpillar,1979,Arequipa,operativo,58947.37,subasta
+L01866_SL01_V01,Maquinaria pesada,Caterpillar,2023,Lima,operativo,198798.95,venta_directa
+L01866_SL04_V01,Maquinaria pesada,Komatsu,2022,Lima,operativo,192774.74,venta_directa
+L01866_SL07_V01,Equipos de carga,Bomag,2022,Lima,operativo,33735.57,venta_directa
+L01866_SL14_V01,Equipos de izaje,JLG,2024,Lima,operativo,45784.24,venta_directa
+L01926_SL01_V01,Plantas industriales,N/A,2020,Cusco,operativo,76000.0,subasta
+L01921_SL01_V01,Plantas industriales,N/A,2019,Trujillo,operativo con observaciones,54000.0,subasta
