@@ -23,9 +23,9 @@ Referencia: `indicaciones.txt` (enunciado del desafío de Alura). Stack: OpenAI 
 - [x] Comunicación Interna (HTML, MD)
 
 ## 3. Supabase (vector store)
-- [ ] Crear proyecto Supabase (free tier)
-- [ ] Habilitar extensión `vector`
-- [ ] Crear tabla `documents` + función `match_documents` (`sql/supabase_setup.sql`)
+- [ ] Crear proyecto Supabase (free tier) — **en progreso, lo crea el usuario**
+- [x] Script `sql/supabase_setup.sql` listo (extensión `vector`, tabla `documents`, función `match_documents`)
+- [ ] Ejecutar el SQL en el proyecto real
 - [ ] Guardar credenciales en `.env` local
 
 ## 4. Pipeline de ingesta
