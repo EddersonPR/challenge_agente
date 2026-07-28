@@ -164,10 +164,9 @@ La app está desplegada en **Streamlit Community Cloud**, conectada al repositor
 Las credenciales (`OPENAI_API_KEY`, `SUPABASE_URL`, `SUPABASE_SERVICE_KEY`) se configuran como
 *secrets* de la app en el panel de Streamlit Cloud, no se versionan en el repo.
 
-**App en producción:** _(agregar URL de Streamlit Community Cloud una vez desplegada)_
+**App en producción:** [bob-subastas-agente-ia.streamlit.app](https://bob-subastas-agente-ia.streamlit.app/)
 
-_(agregar aquí una captura de pantalla o video corto del agente corriendo en Streamlit
-Community Cloud)_
+![Agente corriendo en Streamlit Community Cloud](docs/deploy_streamlit_cloud.png)
 
 ## Ejemplos de preguntas que el agente puede responder
 

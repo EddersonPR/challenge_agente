@@ -52,9 +52,9 @@ Referencia: `indicaciones.txt` (enunciado del desafío de Alura). Stack: OpenAI 
 - [x] Push del proyecto (sin secretos)
 
 ## 9. Deploy en Streamlit Community Cloud
-- [ ] Conectar repo, configurar secrets
-- [ ] Deploy exitoso
-- [ ] Captura de pantalla o video del agente corriendo en la nube
+- [x] Conectar repo, configurar secrets
+- [x] Deploy exitoso — [bob-subastas-agente-ia.streamlit.app](https://bob-subastas-agente-ia.streamlit.app/)
+- [x] Captura de pantalla del agente corriendo en la nube (validado con chrome-devtools MCP, `docs/deploy_streamlit_cloud.png`)
 
 ## 10. README.md
 - [x] Descripción general
@@ -64,4 +64,9 @@ Referencia: `indicaciones.txt` (enunciado del desafío de Alura). Stack: OpenAI 
 - [x] Instrucciones para ejecutar el proyecto
 - [x] Ejemplos de preguntas
 - [x] Ejemplos de respuestas (reales, capturados en las pruebas)
-- [ ] Imagen/video del deploy (pendiente hasta tener la app publicada en Streamlit Cloud)
+- [x] Imagen/video del deploy (`docs/deploy_streamlit_cloud.png`)
+
+---
+
+**Proyecto completo.** Todos los requisitos del desafío están cumplidos, salvo el despliegue en
+OCI (ver nota al inicio de este documento y la sección correspondiente del README).
