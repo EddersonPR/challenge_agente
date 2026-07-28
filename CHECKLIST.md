@@ -48,11 +48,11 @@ Referencia: `indicaciones.txt` (enunciado del desafío de Alura). Stack: OpenAI 
 - [x] Probada la app Streamlit real en el navegador (chat multi-turno, cita fuentes correctas)
 
 ## 8. GitHub
-- [ ] Crear repo público — **lo hace el usuario**
-- [ ] Push del proyecto (sin secretos) — **lo hace el usuario**
+- [x] Crear repo público — [github.com/EddersonPR/challenge_agente](https://github.com/EddersonPR/challenge_agente)
+- [x] Push del proyecto (sin secretos)
 
 ## 9. Deploy en Streamlit Community Cloud
-- [ ] Conectar repo, configurar secrets (pendiente de que el repo exista en GitHub)
+- [ ] Conectar repo, configurar secrets
 - [ ] Deploy exitoso
 - [ ] Captura de pantalla o video del agente corriendo en la nube
 

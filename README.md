@@ -7,6 +7,8 @@ Markdown, CSV, JSON y HTML.
 
 Proyecto desarrollado para el desafío de Inteligencia Artificial de **Alura**.
 
+**Repositorio:** [github.com/EddersonPR/challenge_agente](https://github.com/EddersonPR/challenge_agente)
+
 > **Sobre los datos**: la empresa usada como referencia es real — [BOB Subastas](https://www.somosbob.com/),
 > un marketplace peruano de subastas industriales (vehículos, maquinaria y activos de segundo
 > uso de grandes empresas). Sin embargo, **todos los documentos internos del agente son
