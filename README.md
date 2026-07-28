@@ -73,7 +73,7 @@ flowchart LR
 ## Tecnologías y herramientas utilizadas
 
 | Componente | Tecnología |
-|---|---|
+| --- | --- |
 | Orquestación del agente | [LangChain](https://python.langchain.com/) + [LangGraph](https://langchain-ai.github.io/langgraph/) |
 | LLM | OpenAI `gpt-4o-mini` |
 | Embeddings | OpenAI `text-embedding-3-small` |
@@ -85,7 +85,7 @@ flowchart LR
 
 ## Estructura del proyecto
 
-```
+```text
 challenge_agente/
 ├── data/sample_docs/       # documentos ficticios de ejemplo, por categoría
 ├── sql/supabase_setup.sql  # extensión pgvector, tabla documents, función match_documents
@@ -129,7 +129,7 @@ En el **SQL Editor** de tu proyecto Supabase, ejecuta el contenido de
 
 Copia `.env.example` a `.env` y completa tus credenciales:
 
-```
+```env
 OPENAI_API_KEY=
 SUPABASE_URL=
 SUPABASE_SERVICE_KEY=
@@ -190,6 +190,7 @@ Las credenciales (`OPENAI_API_KEY`, `SUPABASE_URL`, `SUPABASE_SERVICE_KEY`) se c
 **Pregunta:** ¿Qué comisión cobra BOB por vender un auto en subasta en vivo?
 
 > BOB cobra las siguientes comisiones por vender un auto en subasta en vivo:
+>
 > - **Autos y vehículos livianos**: 8% de la venta, con una comisión mínima de USD 150.
 > - **Camiones y vehículos pesados**: 7% de la venta, con una comisión mínima de USD 300.
 >
